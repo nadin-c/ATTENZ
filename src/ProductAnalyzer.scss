@@ -1,0 +1,122 @@
+.pa-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+  font-family: "Inter", sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Upload */
+
+.pa-file-input {
+  padding: 10px;
+  border: 2px dashed #d0d7ff;
+  width: 100%;
+  border-radius: 10px;
+  background: #f8faff;
+}
+
+/* Button */
+
+.pa-btn {
+  margin-top: 15px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #5b7cff, #7f53ff);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pa-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(91, 124, 255, 0.35);
+}
+
+.pa-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error */
+
+.pa-error {
+  color: #ff4d4f;
+  margin-top: 10px;
+}
+
+/* Loader */
+
+.pa-loader {
+  margin: 25px auto;
+  width: 48px;
+  height: 48px;
+  border: 4px solid #e6eaff;
+  border-top: 4px solid #6c7cff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Result Card */
+
+.pa-result {
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Color Cards */
+
+.pa-color-card {
+  padding: 14px;
+  border-radius: 10px;
+  min-width: 120px;
+  text-align: center;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Grid */
+
+.pa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+
+/* Image Cards */
+
+.pa-image-card {
+  background: white;
+  padding: 14px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+.pa-image-card:hover {
+  transform: translateY(-3px);
+}
+
+.pa-image-card img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
